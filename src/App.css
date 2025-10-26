@@ -1,0 +1,156 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+.equal-spacing {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.gun-image-size {
+  width: 100px;
+  height: auto;
+}
+
+.map-image-size {
+  width: 400px;
+  height: auto;
+  border-radius: 5%;
+}
+
+.boxed {
+  border: 1px solid;
+  padding: 1rem 1rem;
+  border-radius: 8px;
+  line-height: 1.4;
+  /* stronger, layered shadow for more depth */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.16), 0 2px 4px rgba(0,0,0,0.08);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  /* allow the back image to overflow if it's scaled larger than the front */
+  overflow: visible;
+}
+
+.boxed:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.24), 0 6px 12px rgba(0,0,0,0.12);
+}
+
+/* Flip card styles: keep markup in `Rifles.jsx` unchanged. JS will toggle .flipped on .boxed */
+.boxed {
+  /* create 3D context */
+  perspective: 1000px;
+  position: relative;
+}
+
+.boxed .flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 500ms cubic-bezier(.2,.9,.3,1);
+}
+
+.boxed .flip-front,
+.boxed .flip-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.boxed .flip-back {
+  transform: rotateY(180deg);
+}
+
+.boxed .flip-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none; /* let clicks pass to the box */
+}
+
+/* When .boxed has .flipped, rotate the inner container */
+.boxed.flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+
+/* Make sure images don't overflow when flipped */
+.boxed img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Small responsive tweak so cards keep a consistent aspect */
+.equal-spacing .boxed {
+  min-width: 160px;
+  min-height: 150px; /* restore previous height */
+}
+
+/* Make GIF on back cover the card neatly */
+.boxed .flip-back img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.boxed .flip-front img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* RIFLES PAGE CSS */
+.rifles-page .boxed .flip-back img {
+  width: 100px !important;
+  
+  object-fit: none;
+
+}
