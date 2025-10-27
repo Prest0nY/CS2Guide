@@ -2,7 +2,7 @@
 
 function Dust2Grenades() {
     return (
-        <div>
+        <div className="dust2-page">
             <nav>
                 <a href="/">Home</a> |{' '}
                 <a href="/spray-patterns">Spray Patterns</a> |{' '}

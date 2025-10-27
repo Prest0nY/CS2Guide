@@ -29,21 +29,28 @@ function Rifles() {
 
                 <h2>Counter - Terrorist</h2>
                 <div className="equal-spacing">
-                    <div className="boxed" data-gif="https://cs.money/blog/wp-content/uploads/sites/2/2023/03/m4a4.gif">
+
+                    <div className="boxed" 
+                        data-gif="https://cs.money/blog/wp-content/uploads/sites/2/2023/03/m4a4.gif">
                         <h3>M4A4</h3>
                         <img className="gun-image-size" src="https://cdn.esportfire-services.com/items/M4A4.png"/>
                     </div>
-                    <div className="boxed" data-gif="https://images.steamusercontent.com/ugc/2471993130166346158/E3F01F7119134FA50354310B302036B45D6E7716/">
+
+                    <div className="boxed" 
+                        data-gif="https://images.steamusercontent.com/ugc/2471993130166346158/E3F01F7119134FA50354310B302036B45D6E7716/">
                         <h3>M4A1 - S</h3>
                         <img className="gun-image-size" src="https://cdn.esportfire-services.com/items/M4A1-S.png"/>
                     </div>
-                    <div className="boxed" data-gif="https://lh6.googleusercontent.com/QcCG1Wmyb_RYF7TZSVvTJICFPzjEAldj5Xu6MYPy_AHuQbAbHoqKFHpqR4uBfULhrI32XZYt_MMHI96H6eOCC6B5_mjuoYzF8kDmN5mkrQ0wSI5Eg11VFnUslKedjrBStrW_uyQ"
-                        data-back-scale="1.2"
-                    >
+
+                    <div className="boxed" 
+                        data-gif="https://cs.money/blog/wp-content/uploads/sites/2/2023/03/famas.gif"
+                        data-back-scale="1.2">
                         <h3>FAMAS</h3>
                         <img className="gun-image-size" src="https://cdn.esportfire-services.com/items/FAMAS.png"/>
                     </div>
-                    <div className="boxed" data-gif="https://scope.gg/guides/content/images/2021/12/AUG-inhuman.gif">
+
+                    <div className="boxed" 
+                        data-gif="https://scope.gg/guides/content/images/2021/12/AUG-inhuman.gif">
                         <h3>AUG</h3>
                         <img className="gun-image-size" src="https://cdn.esportfire-services.com/items/AUG.png"/>
                     </div>
